@@ -10,8 +10,6 @@ interface ApiRootResponse extends ApiStatusResponse {
   readonly service: string;
 }
 
-
-
 const createStatusPayload = (message: string): ApiStatusResponse => ({
   message,
   status: "ok",

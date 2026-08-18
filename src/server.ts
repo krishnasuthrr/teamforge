@@ -1,7 +1,7 @@
 import app from "./index.js";
 
 const DEFAULT_PORT = 3000;
-const DEFAULT_HOST = "0.0.0.0";
+const DEFAULT_HOST = "localhost";
 
 const resolvePort = (value: string | undefined): number => {
   if (value === undefined) {
